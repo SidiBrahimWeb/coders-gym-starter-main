@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.container {
+  overflow: hidden;
+}
+@layer components {
+  .primary-btn {
+    @apply bg-primary text-white font-semibold py-3 px-6 rounded-md
+   hover:scale-110 duration-300;
+  }
+}
+@layer utilities {
+  .drop-shadow {
+    filter: drop-shadow(-6px 8px 15px rgb(0, 0, 0, 0, 2));
+  }
+}
